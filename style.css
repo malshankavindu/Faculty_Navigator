@@ -1,0 +1,91 @@
+body {
+    background: 
+        radial-gradient(#0a02271a 2px, transparent 0) 0 0,
+        radial-gradient(#0a02271a 2px, transparent 0) 20px 20px,
+        linear-gradient(135deg, rgba(243, 255, 230, 0.8), rgba(224, 224, 193, 0.6));
+
+    background-size: 40px 40px, 40px 40px, 100% 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header h1{
+    font-size: 50px;
+    color: #0a0227b3;
+    font-weight: bold;
+}
+
+.textbox{
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    background-color: rgb(224, 224, 193);
+    border: 1px solid #ddd ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+    width: fit-content;
+    border-radius: 10px;
+    max-width: 600px;
+    border: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.textbox h2{
+    font-size: 30px;
+    color: #0a0227b7;
+    font-weight: lighter;
+    text-align: center;
+    margin: 0;
+}
+
+.textbox p{
+    font-size: 15px;
+}
+.imagebox{
+    margin: 40px auto;
+    border: 1px solid #ddd ;
+    width: fit-content;
+    display: block;
+}
+
+.image{
+    width: auto;
+    height: auto;
+    max-width: 100%;
+}
+
+.bottombox{
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin: 0 auto;
+width: 60%;
+margin-top: 40px;
+}
+
+.bottombox h2{
+    font-size: 30px;
+    color: #0a0227b7;
+    font-weight: bold;
+    padding-top: 10px;
+    margin: 0;
+}
+
+.bottombox h3{
+    font-size: 20px;
+    color: #0a0227b7;
+    font-weight: bold;
+    padding-bottom: 20px;
+    padding-top: 50px;
+    margin: 0;
+}
